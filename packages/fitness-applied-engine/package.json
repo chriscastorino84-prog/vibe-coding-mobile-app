@@ -1,0 +1,24 @@
+{
+  "name": "@fitness-applied/engine",
+  "version": "2.0.0-alpha.0",
+  "private": true,
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "build:catalog": "tsx scripts/build-catalog.ts",
+    "scenario-matrix": "tsx scripts/scenario-matrix.ts",
+    "coverage-audit": "tsx scripts/coverage-audit.ts"
+  },
+  "dependencies": {
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.4",
+    "tsx": "^4.23.15",
+    "typescript": "~6.0.3",
+    "vitest": "^3.2.7"
+  }
+}

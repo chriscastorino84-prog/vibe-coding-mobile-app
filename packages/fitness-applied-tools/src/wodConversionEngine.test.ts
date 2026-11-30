@@ -198,3 +198,18 @@ describe('WOD conversion engine, box shorthand and the glossary', () => {
     expect(p.warnings.some((w) => w.startsWith('Partner'))).toBe(true);
   });
 });
+
+describe('inline loads stay on their own movement', () => {
+  const lex = JSON.parse(readFileSync(new URL('../../../scripts/wod-compiler/movements.json', import.meta.url), 'utf8')) as WodLexicon;
+  for (const text of [
+    '21-15-9 reps for time of:\nThrusters (95/65 lb)\nPull-ups',
+    '21-15-9 reps for time of:\nThrusters, 95/65 lb\nPull-ups',
+  ]) {
+    it(`ties the load to the thruster, not the pull-up: ${JSON.stringify(text)}`, () => {
+      const lines = parseWodDetailed(text, { lexicon: lex }).lines.filter((l) => l.kind === 'movement');
+      expect(lines.map((l) => l.movementId)).toEqual(['thruster', 'pull-up']);
+      expect(lines[0].load).toEqual({ men: '95 lb', women: '65 lb' });
+      expect(lines[1].load).toBeUndefined();
+    });
+  }
+});

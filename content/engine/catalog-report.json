@@ -1,0 +1,4317 @@
+{
+ "counts": {
+  "catalog": 876,
+  "lexicon": 180,
+  "lexiconMerged": 116,
+  "lexiconStandalone": 61,
+  "authored": 60,
+  "exercises": 997,
+  "nonExercises": 3
+ },
+ "progressions": {
+  "linked": 867,
+  "eligible": 871,
+  "standalone": 4,
+  "unlinked": [],
+  "widened": 106
+ },
+ "lexiconMap": {
+  "air-squat": "bodyweight-squat",
+  "back-squat": "barbell-full-squat",
+  "front-squat": "front-squat-clean-grip",
+  "overhead-squat": "overhead-squat",
+  "goblet-squat": "goblet-squat",
+  "dumbbell-front-squat": "dumbbell-squat",
+  "pistol": "pistol",
+  "jumping-squat": "freehand-jump-squat",
+  "wall-ball": "wall-ball",
+  "thruster": "thruster",
+  "dumbbell-thruster": "dumbbell-thruster",
+  "deadlift": "barbell-deadlift",
+  "dumbbell-deadlift": "dumbbell-deadlift",
+  "sumo-deadlift-high-pull": "kettlebell-sumo-high-pull",
+  "romanian-deadlift": "romanian-deadlift",
+  "clean": "clean",
+  "power-clean": "power-clean",
+  "hang-clean": "hang-clean",
+  "hang-power-clean": "hang-clean",
+  "clean-and-jerk": "clean-and-jerk",
+  "dumbbell-clean": "dumbbell-clean",
+  "dumbbell-clean-and-jerk": "dumbbell-clean-and-jerk",
+  "medicine-ball-clean": "medicine-ball-clean",
+  "snatch": "snatch",
+  "power-snatch": "power-snatch",
+  "hang-snatch": "hang-snatch",
+  "hang-power-snatch": "hang-snatch",
+  "dumbbell-snatch": "dumbbell-snatch",
+  "kettlebell-snatch": "one-arm-kettlebell-snatch",
+  "snatch-balance": "snatch-balance",
+  "snatch-pull": "snatch-pull",
+  "clean-pull": "clean-pull",
+  "shoulder-press": "barbell-shoulder-press",
+  "push-press": "push-press",
+  "push-jerk": "split-jerk",
+  "split-jerk": "split-jerk",
+  "shoulder-to-overhead": "push-press",
+  "dumbbell-shoulder-to-overhead": "dumbbell-shoulder-press",
+  "ground-to-overhead": "clean-and-jerk",
+  "bench-press": "barbell-bench-press-medium-grip",
+  "dumbbell-bench-press": "dumbbell-bench-press",
+  "floor-press": "floor-press",
+  "kettlebell-swing": "one-arm-kettlebell-swings",
+  "russian-kettlebell-swing": "one-arm-kettlebell-swings",
+  "turkish-get-up": "kettlebell-turkish-get-up-lunge-style",
+  "weighted-dip": "parallel-bar-dip",
+  "dumbbell-row": "bent-over-two-dumbbell-row",
+  "bent-over-row": "bent-over-barbell-row",
+  "good-morning": "good-morning",
+  "pull-up": "pullups",
+  "strict-pull-up": "pullups",
+  "chest-to-bar-pull-up": "pullups",
+  "weighted-pull-up": "weighted-pull-ups",
+  "l-pull-up": "pullups",
+  "jumping-pull-up": "pullups",
+  "burpee-pull-up": "pullups",
+  "chin-up": "chin-up",
+  "ring-row": "ring-row",
+  "push-up": "pushups",
+  "hand-release-push-up": "pushups",
+  "ring-push-up": "ring-push-up",
+  "handstand-push-up": "handstand-push-ups",
+  "strict-handstand-push-up": "handstand-push-ups",
+  "deficit-handstand-push-up": "handstand-push-ups",
+  "handstand-walk": "handstand-walk",
+  "handstand-hold": "handstand-hold",
+  "shoulder-tap": "shoulder-tap",
+  "wall-walk": "wall-walk",
+  "ring-dip": "ring-dips",
+  "dip": "parallel-bar-dip",
+  "muscle-up": "muscle-up-wod",
+  "strict-muscle-up": "strict-muscle-up",
+  "bar-muscle-up": "muscle-up",
+  "toes-to-bar": "toes-to-bar",
+  "knees-to-elbows": "knees-to-elbows",
+  "hanging-knee-raise": "hanging-leg-raise",
+  "sit-up": "sit-up",
+  "ghd-sit-up": "ghd-sit-up",
+  "v-up": "v-up",
+  "back-extension": "hyperextensions-back-extensions",
+  "hip-extension": "hyperextensions-back-extensions",
+  "hip-and-back-extension": "hyperextensions-back-extensions",
+  "glute-ham-raise": "glute-ham-raise",
+  "l-sit": "l-sit",
+  "plank": "plank",
+  "hollow-hold": "hollow-hold",
+  "burpee": "burpee",
+  "bar-facing-burpee": "bar-facing-burpee",
+  "burpee-over-dumbbell": "burpee-over-dumbbell",
+  "burpee-over-rower": "burpee-over-rower",
+  "burpee-box-jump": "box-jump-multiple-response",
+  "burpee-box-jump-over": "box-jump-multiple-response",
+  "burpee-to-target": "burpee-to-target",
+  "dumbbell-burpee-deadlift": "dumbbell-burpee-deadlift",
+  "box-jump": "box-jump-multiple-response",
+  "box-jump-over": "box-jump-multiple-response",
+  "box-step-up": "box-step-up",
+  "dumbbell-box-step-up": "dumbbell-step-ups",
+  "dumbbell-box-step-over": "dumbbell-step-ups",
+  "broad-jump": "broad-jump",
+  "lunge": "bodyweight-walking-lunge",
+  "dumbbell-lunge": "dumbbell-lunges",
+  "barbell-lunge": "barbell-walking-lunge",
+  "double-under": "rope-jumping",
+  "double-under-crossover": "rope-jumping",
+  "triple-under": "rope-jumping",
+  "single-under": "rope-jumping",
+  "run": "run",
+  "row": "rowing-stationary",
+  "bike": "bike",
+  "ski": "ski",
+  "swim": "swim",
+  "ruck": "ruck",
+  "rope-climb": "rope-climb",
+  "legless-rope-climb": "rope-climb",
+  "farmers-carry": "farmers-carry",
+  "sandbag-carry": "sandbag-load",
+  "sandbag-clean": "sandbag-load",
+  "sled-push": "sled-push",
+  "sled-pull": "sled-drag-harness",
+  "tire-flip": "tire-flip",
+  "bear-crawl": "bear-crawl",
+  "pegboard": "pegboard",
+  "rope-jump-skip": "rope-jumping",
+  "dumbbell-overhead-squat": "dumbbell-overhead-squat",
+  "devils-press": "devils-press",
+  "man-maker": "man-maker",
+  "renegade-row": "renegade-row",
+  "kettlebell-deadlift": "kettlebell-one-legged-deadlift",
+  "kettlebell-thruster": "kettlebell-thruster",
+  "sumo-deadlift": "sumo-deadlift",
+  "zercher-squat": "barbell-full-squat",
+  "sots-press": "barbell-shoulder-press",
+  "hip-thrust": "barbell-hip-thrust",
+  "mountain-climber": "mountain-climbers",
+  "jumping-jack": "jumping-jack",
+  "bar-hop": "bar-hop",
+  "windshield-wiper": "windshield-wiper",
+  "skin-the-cat": "skin-the-cat",
+  "shoot-through": "shoot-through",
+  "slam-ball": "overhead-slam",
+  "medicine-ball-throw": "medicine-ball-chest-pass",
+  "plate-overhead": "plate-overhead",
+  "kettlebell-halo": "kettlebell-halo",
+  "kettlebell-windmill": "kettlebell-windmill",
+  "bear-complex": "clean-and-jerk",
+  "shuttle-run": "shuttle-run",
+  "bike-sprint": "bike-sprint",
+  "dumbbell-swing": "dumbbell-swing",
+  "goblet-carry": "goblet-carry",
+  "weighted-plank": "plank",
+  "dead-hang": "dead-hang",
+  "ring-support": "ring-support",
+  "wall-sit": "wall-sit",
+  "superman": "superman",
+  "russian-twist": "russian-twist",
+  "flutter-kick": "flutter-kicks",
+  "crunch": "crunches",
+  "dumbbell-curl": "dumbbell-bicep-curl",
+  "tricep-extension": "dumbbell-one-arm-triceps-extension",
+  "lateral-raise": "side-lateral-raise",
+  "face-pull": "face-pull",
+  "calf-raise": "standing-calf-raises",
+  "kettlebell-complex": "one-arm-kettlebell-clean-and-jerk",
+  "sandbag-squat": "sandbag-load",
+  "sandbag-lunge": "sandbag-load",
+  "yoke-carry": "rickshaw-carry",
+  "axle-clean": "clean-and-jerk",
+  "wall-ball-sit-up": "sit-up",
+  "weighted-sit-up": "weighted-sit-up",
+  "box-jump-step-down": "box-jump-multiple-response",
+  "hanging-l-sit": "hanging-l-sit",
+  "bike-distance": "bike-distance",
+  "ski-distance": "ski-distance",
+  "up-down": "up-down",
+  "plank-up-down": "plank",
+  "step-through": "step-through"
+ },
+ "nonExercises": [
+  {
+   "id": "cindy-round",
+   "reason": "a benchmark round is a block of three exercises, not an exercise"
+  },
+  {
+   "id": "skills-practice",
+   "reason": "open skill practice is a block format, not an exercise"
+  },
+  {
+   "id": "rest",
+   "reason": "rest is block structure (a rest interval), not an exercise"
+  }
+ ],
+ "needsReview": [
+  {
+   "id": "crucifix",
+   "name": "Crucifix",
+   "confidence": 0.67,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    },
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    },
+    {
+     "column": "jointActions",
+     "reason": "no joint action derived"
+    }
+   ]
+  },
+  {
+   "id": "backward-drag",
+   "name": "Backward Drag",
+   "confidence": 0.72,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    },
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "circus-bell",
+   "name": "Circus Bell",
+   "confidence": 0.72,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    },
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "conans-wheel",
+   "name": "Conan's Wheel",
+   "confidence": 0.72,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    },
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "drop-push",
+   "name": "Drop Push",
+   "confidence": 0.72,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    },
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "heavy-bag-thrust",
+   "name": "Heavy Bag Thrust",
+   "confidence": 0.72,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    },
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "keg-load",
+   "name": "Keg Load",
+   "confidence": 0.72,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    },
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "kettlebell-halo",
+   "name": "Kettlebell Halo",
+   "confidence": 0.72,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    },
+    {
+     "column": "jointActions",
+     "reason": "no joint action derived"
+    }
+   ]
+  },
+  {
+   "id": "man-maker",
+   "name": "Man-maker",
+   "confidence": 0.72,
+   "review": [
+    {
+     "column": "instructions",
+     "reason": "lexicon movement: one-line cue only, needs full instructions"
+    },
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    },
+    {
+     "column": "jointActions",
+     "reason": "no joint action derived"
+    }
+   ]
+  },
+  {
+   "id": "plate-overhead",
+   "name": "Plate ground-to-overhead",
+   "confidence": 0.72,
+   "review": [
+    {
+     "column": "instructions",
+     "reason": "lexicon movement: one-line cue only, needs full instructions"
+    },
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    },
+    {
+     "column": "jointActions",
+     "reason": "no joint action derived"
+    }
+   ]
+  },
+  {
+   "id": "platform-hamstring-slides",
+   "name": "Platform Hamstring Slides",
+   "confidence": 0.72,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    },
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "quick-leap",
+   "name": "Quick Leap",
+   "confidence": 0.72,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    },
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "single-dumbbell-raise",
+   "name": "Single Dumbbell Raise",
+   "confidence": 0.72,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    },
+    {
+     "column": "jointActions",
+     "reason": "no joint action derived"
+    }
+   ]
+  },
+  {
+   "id": "single-leg-push-off",
+   "name": "Single Leg Push-off",
+   "confidence": 0.72,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    },
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "kneeling-arm-drill",
+   "name": "Kneeling Arm Drill",
+   "confidence": 0.74,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    },
+    {
+     "column": "mechanic",
+     "reason": "source has no compound/isolation flag"
+    }
+   ]
+  },
+  {
+   "id": "alternating-deltoid-raise",
+   "name": "Alternating Deltoid Raise",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "around-the-worlds",
+   "name": "Around The Worlds",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "atlas-stone-trainer",
+   "name": "Atlas Stone Trainer",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "atlas-stones",
+   "name": "Atlas Stones",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "backward-medicine-ball-throw",
+   "name": "Backward Medicine Ball Throw",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "barbell-incline-shoulder-raise",
+   "name": "Barbell Incline Shoulder Raise",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "battling-ropes",
+   "name": "Battling Ropes",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "bent-over-low-pulley-side-lateral",
+   "name": "Bent Over Low-Pulley Side Lateral",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "butterfly",
+   "name": "Butterfly",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "cable-hip-adduction",
+   "name": "Cable Hip Adduction",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "cable-incline-pushdown",
+   "name": "Cable Incline Pushdown",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "cable-iron-cross",
+   "name": "Cable Iron Cross",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "cable-seated-lateral-raise",
+   "name": "Cable Seated Lateral Raise",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "car-drivers",
+   "name": "Car Drivers",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "catch-and-overhead-throw",
+   "name": "Catch and Overhead Throw",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "chest-push-from-3-point-stance",
+   "name": "Chest Push from 3 point stance",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "chest-push-multiple-response",
+   "name": "Chest Push (multiple response)",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "chest-push-single-response",
+   "name": "Chest Push (single response)",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "cross-over-with-bands",
+   "name": "Cross Over - With Bands",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "double-leg-butt-kick",
+   "name": "Double Leg Butt Kick",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "downward-facing-balance",
+   "name": "Downward Facing Balance",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "dumbbell-incline-shoulder-raise",
+   "name": "Dumbbell Incline Shoulder Raise",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "dumbbell-lying-one-arm-rear-lateral-raise",
+   "name": "Dumbbell Lying One-Arm Rear Lateral Raise",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "dumbbell-lying-rear-lateral-raise",
+   "name": "Dumbbell Lying Rear Lateral Raise",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "dumbbell-raise",
+   "name": "Dumbbell Raise",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "dumbbell-scaption",
+   "name": "Dumbbell Scaption",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "flutter-kicks",
+   "name": "Flutter Kicks",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "front-cable-raise",
+   "name": "Front Cable Raise",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "front-dumbbell-raise",
+   "name": "Front Dumbbell Raise",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "front-incline-dumbbell-raise",
+   "name": "Front Incline Dumbbell Raise",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "front-plate-raise",
+   "name": "Front Plate Raise",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "front-two-dumbbell-raise",
+   "name": "Front Two-Dumbbell Raise",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "glute-kickback",
+   "name": "Glute Kickback",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "hip-extension-with-bands",
+   "name": "Hip Extension with Bands",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "hip-flexion-with-band",
+   "name": "Hip Flexion with Band",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "hip-lift-with-band",
+   "name": "Hip Lift with Band",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "incline-bench-pull",
+   "name": "Incline Bench Pull",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "incline-dumbbell-bench-with-palms-facing-in",
+   "name": "Incline Dumbbell Bench With Palms Facing In",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "iron-cross",
+   "name": "Iron Cross",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "isometric-chest-squeezes",
+   "name": "Isometric Chest Squeezes",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "isometric-wipers",
+   "name": "Isometric Wipers",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "kettlebell-pirate-ships",
+   "name": "Kettlebell Pirate Ships",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "kettlebell-sumo-high-pull",
+   "name": "Kettlebell Sumo High Pull",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "landmine-linear-jammer",
+   "name": "Landmine Linear Jammer",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "lateral-raise-with-bands",
+   "name": "Lateral Raise - With Bands",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "leg-lift",
+   "name": "Leg Lift",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "linear-3-part-start-technique",
+   "name": "Linear 3-Part Start Technique",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "linear-acceleration-wall-drill",
+   "name": "Linear Acceleration Wall Drill",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "log-lift",
+   "name": "Log Lift",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "lying-one-arm-lateral-raise",
+   "name": "Lying One-Arm Lateral Raise",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "medicine-ball-chest-pass",
+   "name": "Medicine Ball Chest Pass",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "medicine-ball-scoop-throw",
+   "name": "Medicine Ball Scoop Throw",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "mountain-climbers",
+   "name": "Mountain Climbers",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "moving-claw-series",
+   "name": "Moving Claw Series",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "one-arm-incline-lateral-raise",
+   "name": "One-Arm Incline Lateral Raise",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "one-arm-side-laterals",
+   "name": "One-Arm Side Laterals",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "one-legged-cable-kickback",
+   "name": "One-Legged Cable Kickback",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "overhead-slam",
+   "name": "Overhead Slam",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "power-partials",
+   "name": "Power Partials",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "prone-manual-hamstring",
+   "name": "Prone Manual Hamstring",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "rack-delivery",
+   "name": "Rack Delivery",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "return-push-from-stance",
+   "name": "Return Push from Stance",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "sandbag-load",
+   "name": "Sandbag Load",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "seated-side-lateral-raise",
+   "name": "Seated Side Lateral Raise",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "side-lateral-raise",
+   "name": "Side Lateral Raise",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "side-laterals-to-front-raise",
+   "name": "Side Laterals to Front Raise",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "side-to-side-box-shuffle",
+   "name": "Side to Side Box Shuffle",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "single-arm-linear-jammer",
+   "name": "Single-Arm Linear Jammer",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "single-leg-butt-kick",
+   "name": "Single Leg Butt Kick",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "smith-incline-shoulder-raise",
+   "name": "Smith Incline Shoulder Raise",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "standing-dumbbell-straight-arm-front-delt-raise-above-head",
+   "name": "Standing Dumbbell Straight-Arm Front Delt Raise Above Head",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "standing-front-barbell-raise-over-head",
+   "name": "Standing Front Barbell Raise Over Head",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "standing-low-pulley-deltoid-raise",
+   "name": "Standing Low-Pulley Deltoid Raise",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "standing-two-arm-overhead-throw",
+   "name": "Standing Two-Arm Overhead Throw",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "step-through",
+   "name": "Kneeling to standing",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "instructions",
+     "reason": "lexicon movement: one-line cue only, needs full instructions"
+    },
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "straight-raises-on-incline-bench",
+   "name": "Straight Raises on Incline Bench",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "tire-flip",
+   "name": "Tire Flip",
+   "confidence": 0.77,
+   "review": [
+    {
+     "column": "patterns",
+     "reason": "pattern inferred from muscles and force, not from the name"
+    }
+   ]
+  },
+  {
+   "id": "balance-board",
+   "name": "Balance Board",
+   "confidence": 0.82,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    },
+    {
+     "column": "jointActions",
+     "reason": "no joint action derived"
+    }
+   ]
+  },
+  {
+   "id": "knee-hip-raise-on-parallel-bars",
+   "name": "Knee/Hip Raise On Parallel Bars",
+   "confidence": 0.82,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    },
+    {
+     "column": "jointActions",
+     "reason": "no joint action derived"
+    }
+   ]
+  },
+  {
+   "id": "otis-up",
+   "name": "Otis-Up",
+   "confidence": 0.82,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    },
+    {
+     "column": "jointActions",
+     "reason": "no joint action derived"
+    }
+   ]
+  },
+  {
+   "id": "anterior-tibialis-smr",
+   "name": "Anterior Tibialis-SMR",
+   "confidence": 0.84,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    },
+    {
+     "column": "mechanic",
+     "reason": "source has no compound/isolation flag"
+    }
+   ]
+  },
+  {
+   "id": "carioca-quick-step",
+   "name": "Carioca Quick Step",
+   "confidence": 0.84,
+   "review": [
+    {
+     "column": "jointActions",
+     "reason": "no joint action derived"
+    },
+    {
+     "column": "mechanic",
+     "reason": "source has no compound/isolation flag"
+    }
+   ]
+  },
+  {
+   "id": "foot-smr",
+   "name": "Foot-SMR",
+   "confidence": 0.84,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    },
+    {
+     "column": "mechanic",
+     "reason": "source has no compound/isolation flag"
+    }
+   ]
+  },
+  {
+   "id": "kettlebell-figure-8",
+   "name": "Kettlebell Figure 8",
+   "confidence": 0.84,
+   "review": [
+    {
+     "column": "jointActions",
+     "reason": "no joint action derived"
+    },
+    {
+     "column": "mechanic",
+     "reason": "source has no compound/isolation flag"
+    }
+   ]
+  },
+  {
+   "id": "neck-smr",
+   "name": "Neck-SMR",
+   "confidence": 0.84,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    },
+    {
+     "column": "mechanic",
+     "reason": "source has no compound/isolation flag"
+    }
+   ]
+  },
+  {
+   "id": "single-cone-sprint-drill",
+   "name": "Single-Cone Sprint Drill",
+   "confidence": 0.84,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    },
+    {
+     "column": "mechanic",
+     "reason": "source has no compound/isolation flag"
+    }
+   ]
+  },
+  {
+   "id": "skating",
+   "name": "Skating",
+   "confidence": 0.84,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    },
+    {
+     "column": "mechanic",
+     "reason": "source has no compound/isolation flag"
+    }
+   ]
+  },
+  {
+   "id": "alternate-heel-touchers",
+   "name": "Alternate Heel Touchers",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "jointActions",
+     "reason": "no joint action derived"
+    }
+   ]
+  },
+  {
+   "id": "axle-deadlift",
+   "name": "Axle Deadlift",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    }
+   ]
+  },
+  {
+   "id": "band-assisted-pull-up",
+   "name": "Band Assisted Pull-Up",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    }
+   ]
+  },
+  {
+   "id": "behind-head-chest-stretch",
+   "name": "Behind Head Chest Stretch",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    }
+   ]
+  },
+  {
+   "id": "bench-sprint",
+   "name": "Bench Sprint",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    }
+   ]
+  },
+  {
+   "id": "bent-knee-hip-raise",
+   "name": "Bent-Knee Hip Raise",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "jointActions",
+     "reason": "no joint action derived"
+    }
+   ]
+  },
+  {
+   "id": "bodyweight-mid-row",
+   "name": "Bodyweight Mid Row",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    }
+   ]
+  },
+  {
+   "id": "bottoms-up",
+   "name": "Bottoms Up",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "jointActions",
+     "reason": "no joint action derived"
+    }
+   ]
+  },
+  {
+   "id": "butt-ups",
+   "name": "Butt-Ups",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "jointActions",
+     "reason": "no joint action derived"
+    }
+   ]
+  },
+  {
+   "id": "cable-judo-flip",
+   "name": "Cable Judo Flip",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "jointActions",
+     "reason": "no joint action derived"
+    }
+   ]
+  },
+  {
+   "id": "car-deadlift",
+   "name": "Car Deadlift",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    }
+   ]
+  },
+  {
+   "id": "chain-handle-extension",
+   "name": "Chain Handle Extension",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    }
+   ]
+  },
+  {
+   "id": "chain-press",
+   "name": "Chain Press",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    }
+   ]
+  },
+  {
+   "id": "chair-leg-extended-stretch",
+   "name": "Chair Leg Extended Stretch",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    }
+   ]
+  },
+  {
+   "id": "chair-upper-body-stretch",
+   "name": "Chair Upper Body Stretch",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    }
+   ]
+  },
+  {
+   "id": "chest-and-front-of-shoulder-stretch",
+   "name": "Chest And Front Of Shoulder Stretch",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    }
+   ]
+  },
+  {
+   "id": "cocoons",
+   "name": "Cocoons",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "jointActions",
+     "reason": "no joint action derived"
+    }
+   ]
+  },
+  {
+   "id": "donkey-calf-raises",
+   "name": "Donkey Calf Raises",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    }
+   ]
+  },
+  {
+   "id": "elbow-to-knee",
+   "name": "Elbow to Knee",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "jointActions",
+     "reason": "no joint action derived"
+    }
+   ]
+  },
+  {
+   "id": "exercise-ball-pull-in",
+   "name": "Exercise Ball Pull-In",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "jointActions",
+     "reason": "no joint action derived"
+    }
+   ]
+  },
+  {
+   "id": "flat-bench-leg-pull-in",
+   "name": "Flat Bench Leg Pull-In",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "jointActions",
+     "reason": "no joint action derived"
+    }
+   ]
+  },
+  {
+   "id": "forward-drag-with-press",
+   "name": "Forward Drag with Press",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    }
+   ]
+  },
+  {
+   "id": "front-cone-hops-or-hurdle-hops",
+   "name": "Front Cone Hops (or hurdle hops)",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    }
+   ]
+  },
+  {
+   "id": "gironda-sternum-chins",
+   "name": "Gironda Sternum Chins",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    }
+   ]
+  },
+  {
+   "id": "hurdle-hops",
+   "name": "Hurdle Hops",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    }
+   ]
+  },
+  {
+   "id": "hyperextensions-back-extensions",
+   "name": "Hyperextensions (Back Extensions)",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    }
+   ]
+  },
+  {
+   "id": "intermediate-groin-stretch",
+   "name": "Intermediate Groin Stretch",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    }
+   ]
+  },
+  {
+   "id": "intermediate-hip-flexor-and-quad-stretch",
+   "name": "Intermediate Hip Flexor and Quad Stretch",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    }
+   ]
+  },
+  {
+   "id": "inverted-row-with-straps",
+   "name": "Inverted Row with Straps",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    }
+   ]
+  },
+  {
+   "id": "it-band-and-glute-stretch",
+   "name": "IT Band and Glute Stretch",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    }
+   ]
+  },
+  {
+   "id": "kettlebell-pass-between-the-legs",
+   "name": "Kettlebell Pass Between The Legs",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "jointActions",
+     "reason": "no joint action derived"
+    }
+   ]
+  },
+  {
+   "id": "lateral-cone-hops",
+   "name": "Lateral Cone Hops",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    }
+   ]
+  },
+  {
+   "id": "leg-pull-in",
+   "name": "Leg Pull-In",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "jointActions",
+     "reason": "no joint action derived"
+    }
+   ]
+  },
+  {
+   "id": "london-bridges",
+   "name": "London Bridges",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    }
+   ]
+  },
+  {
+   "id": "lying-bent-leg-groin",
+   "name": "Lying Bent Leg Groin",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    }
+   ]
+  },
+  {
+   "id": "lying-hamstring",
+   "name": "Lying Hamstring",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    }
+   ]
+  },
+  {
+   "id": "mixed-grip-chin",
+   "name": "Mixed Grip Chin",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    }
+   ]
+  },
+  {
+   "id": "on-your-back-quad-stretch",
+   "name": "On-Your-Back Quad Stretch",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    }
+   ]
+  },
+  {
+   "id": "one-arm-medicine-ball-slam",
+   "name": "One-Arm Medicine Ball Slam",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "jointActions",
+     "reason": "no joint action derived"
+    }
+   ]
+  },
+  {
+   "id": "one-handed-hang",
+   "name": "One Handed Hang",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    }
+   ]
+  },
+  {
+   "id": "overhead-lat",
+   "name": "Overhead Lat",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    }
+   ]
+  },
+  {
+   "id": "pegboard",
+   "name": "Pegboard ascent",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "instructions",
+     "reason": "lexicon movement: one-line cue only, needs full instructions"
+    },
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    }
+   ]
+  },
+  {
+   "id": "peroneals-stretch",
+   "name": "Peroneals Stretch",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    }
+   ]
+  },
+  {
+   "id": "posterior-tibialis-stretch",
+   "name": "Posterior Tibialis Stretch",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    }
+   ]
+  },
+  {
+   "id": "quad-stretch",
+   "name": "Quad Stretch",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    }
+   ]
+  },
+  {
+   "id": "rickshaw-carry",
+   "name": "Rickshaw Carry",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    }
+   ]
+  },
+  {
+   "id": "rickshaw-deadlift",
+   "name": "Rickshaw Deadlift",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    }
+   ]
+  },
+  {
+   "id": "round-the-world-shoulder-stretch",
+   "name": "Round The World Shoulder Stretch",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    }
+   ]
+  },
+  {
+   "id": "ruck",
+   "name": "Ruck",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "instructions",
+     "reason": "lexicon movement: one-line cue only, needs full instructions"
+    },
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    }
+   ]
+  },
+  {
+   "id": "seated-flat-bench-leg-pull-in",
+   "name": "Seated Flat Bench Leg Pull-In",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "jointActions",
+     "reason": "no joint action derived"
+    }
+   ]
+  },
+  {
+   "id": "shoot-through",
+   "name": "Shoot-through",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "instructions",
+     "reason": "lexicon movement: one-line cue only, needs full instructions"
+    },
+    {
+     "column": "jointActions",
+     "reason": "no joint action derived"
+    }
+   ]
+  },
+  {
+   "id": "side-hop-sprint",
+   "name": "Side Hop-Sprint",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    }
+   ]
+  },
+  {
+   "id": "side-to-side-chins",
+   "name": "Side To Side Chins",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    }
+   ]
+  },
+  {
+   "id": "single-leg-hop-progression",
+   "name": "Single-Leg Hop Progression",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    }
+   ]
+  },
+  {
+   "id": "single-leg-lateral-hop",
+   "name": "Single-Leg Lateral Hop",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    }
+   ]
+  },
+  {
+   "id": "single-leg-stride-jump",
+   "name": "Single-Leg Stride Jump",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    }
+   ]
+  },
+  {
+   "id": "skin-the-cat",
+   "name": "Skin the cat",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "instructions",
+     "reason": "lexicon movement: one-line cue only, needs full instructions"
+    },
+    {
+     "column": "jointActions",
+     "reason": "no joint action derived"
+    }
+   ]
+  },
+  {
+   "id": "smith-machine-hip-raise",
+   "name": "Smith Machine Hip Raise",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "jointActions",
+     "reason": "no joint action derived"
+    }
+   ]
+  },
+  {
+   "id": "spell-caster",
+   "name": "Spell Caster",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "jointActions",
+     "reason": "no joint action derived"
+    }
+   ]
+  },
+  {
+   "id": "standing-biceps-stretch",
+   "name": "Standing Biceps Stretch",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    }
+   ]
+  },
+  {
+   "id": "standing-cable-lift",
+   "name": "Standing Cable Lift",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "jointActions",
+     "reason": "no joint action derived"
+    }
+   ]
+  },
+  {
+   "id": "standing-elevated-quad-stretch",
+   "name": "Standing Elevated Quad Stretch",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    }
+   ]
+  },
+  {
+   "id": "standing-hamstring-and-calf-stretch",
+   "name": "Standing Hamstring and Calf Stretch",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    }
+   ]
+  },
+  {
+   "id": "stride-jump-crossover",
+   "name": "Stride Jump Crossover",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    }
+   ]
+  },
+  {
+   "id": "supine-one-arm-overhead-throw",
+   "name": "Supine One-Arm Overhead Throw",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "jointActions",
+     "reason": "no joint action derived"
+    }
+   ]
+  },
+  {
+   "id": "supine-two-arm-overhead-throw",
+   "name": "Supine Two-Arm Overhead Throw",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "jointActions",
+     "reason": "no joint action derived"
+    }
+   ]
+  },
+  {
+   "id": "suspended-fallout",
+   "name": "Suspended Fallout",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "jointActions",
+     "reason": "no joint action derived"
+    }
+   ]
+  },
+  {
+   "id": "svend-press",
+   "name": "Svend Press",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    }
+   ]
+  },
+  {
+   "id": "up-down",
+   "name": "Up-down",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "instructions",
+     "reason": "lexicon movement: one-line cue only, needs full instructions"
+    },
+    {
+     "column": "jointActions",
+     "reason": "no joint action derived"
+    }
+   ]
+  },
+  {
+   "id": "weighted-sit-ups-with-bands",
+   "name": "Weighted Sit-Ups - With Bands",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    }
+   ]
+  },
+  {
+   "id": "weighted-squat",
+   "name": "Weighted Squat",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    }
+   ]
+  },
+  {
+   "id": "wrist-roller",
+   "name": "Wrist Roller",
+   "confidence": 0.87,
+   "review": [
+    {
+     "column": "equipment",
+     "reason": "source equipment is \"other\"; name did not identify it"
+    }
+   ]
+  },
+  {
+   "id": "bicycling",
+   "name": "Bicycling",
+   "confidence": 0.89,
+   "review": [
+    {
+     "column": "mechanic",
+     "reason": "source has no compound/isolation flag"
+    }
+   ]
+  },
+  {
+   "id": "bicycling-stationary",
+   "name": "Bicycling, Stationary",
+   "confidence": 0.89,
+   "review": [
+    {
+     "column": "mechanic",
+     "reason": "source has no compound/isolation flag"
+    }
+   ]
+  },
+  {
+   "id": "brachialis-smr",
+   "name": "Brachialis-SMR",
+   "confidence": 0.89,
+   "review": [
+    {
+     "column": "mechanic",
+     "reason": "source has no compound/isolation flag"
+    }
+   ]
+  },
+  {
+   "id": "calves-smr",
+   "name": "Calves-SMR",
+   "confidence": 0.89,
+   "review": [
+    {
+     "column": "mechanic",
+     "reason": "source has no compound/isolation flag"
+    }
+   ]
+  },
+  {
+   "id": "double-kettlebell-windmill",
+   "name": "Double Kettlebell Windmill",
+   "confidence": 0.89,
+   "review": [
+    {
+     "column": "mechanic",
+     "reason": "source has no compound/isolation flag"
+    }
+   ]
+  },
+  {
+   "id": "elliptical-trainer",
+   "name": "Elliptical Trainer",
+   "confidence": 0.89,
+   "review": [
+    {
+     "column": "mechanic",
+     "reason": "source has no compound/isolation flag"
+    }
+   ]
+  },
+  {
+   "id": "jogging-treadmill",
+   "name": "Jogging, Treadmill",
+   "confidence": 0.89,
+   "review": [
+    {
+     "column": "mechanic",
+     "reason": "source has no compound/isolation flag"
+    }
+   ]
+  },
+  {
+   "id": "lower-back-smr",
+   "name": "Lower Back-SMR",
+   "confidence": 0.89,
+   "review": [
+    {
+     "column": "mechanic",
+     "reason": "source has no compound/isolation flag"
+    }
+   ]
+  },
+  {
+   "id": "peroneals-smr",
+   "name": "Peroneals-SMR",
+   "confidence": 0.89,
+   "review": [
+    {
+     "column": "mechanic",
+     "reason": "source has no compound/isolation flag"
+    }
+   ]
+  },
+  {
+   "id": "recumbent-bike",
+   "name": "Recumbent Bike",
+   "confidence": 0.89,
+   "review": [
+    {
+     "column": "mechanic",
+     "reason": "source has no compound/isolation flag"
+    }
+   ]
+  },
+  {
+   "id": "reverse-hyperextension",
+   "name": "Reverse Hyperextension",
+   "confidence": 0.89,
+   "review": [
+    {
+     "column": "mechanic",
+     "reason": "source has no compound/isolation flag"
+    }
+   ]
+  },
+  {
+   "id": "rhomboids-smr",
+   "name": "Rhomboids-SMR",
+   "confidence": 0.89,
+   "review": [
+    {
+     "column": "mechanic",
+     "reason": "source has no compound/isolation flag"
+    }
+   ]
+  },
+  {
+   "id": "rope-jumping",
+   "name": "Rope Jumping",
+   "confidence": 0.89,
+   "review": [
+    {
+     "column": "mechanic",
+     "reason": "source has no compound/isolation flag"
+    }
+   ]
+  },
+  {
+   "id": "rowing-stationary",
+   "name": "Rowing, Stationary",
+   "confidence": 0.89,
+   "review": [
+    {
+     "column": "mechanic",
+     "reason": "source has no compound/isolation flag"
+    }
+   ]
+  },
+  {
+   "id": "running-treadmill",
+   "name": "Running, Treadmill",
+   "confidence": 0.89,
+   "review": [
+    {
+     "column": "mechanic",
+     "reason": "source has no compound/isolation flag"
+    }
+   ]
+  },
+  {
+   "id": "side-bridge",
+   "name": "Side Bridge",
+   "confidence": 0.89,
+   "review": [
+    {
+     "column": "mechanic",
+     "reason": "source has no compound/isolation flag"
+    }
+   ]
+  },
+  {
+   "id": "stairmaster",
+   "name": "Stairmaster",
+   "confidence": 0.89,
+   "review": [
+    {
+     "column": "mechanic",
+     "reason": "source has no compound/isolation flag"
+    }
+   ]
+  },
+  {
+   "id": "step-mill",
+   "name": "Step Mill",
+   "confidence": 0.89,
+   "review": [
+    {
+     "column": "mechanic",
+     "reason": "source has no compound/isolation flag"
+    }
+   ]
+  },
+  {
+   "id": "trail-running-walking",
+   "name": "Trail Running/Walking",
+   "confidence": 0.89,
+   "review": [
+    {
+     "column": "mechanic",
+     "reason": "source has no compound/isolation flag"
+    }
+   ]
+  },
+  {
+   "id": "walking-treadmill",
+   "name": "Walking, Treadmill",
+   "confidence": 0.89,
+   "review": [
+    {
+     "column": "mechanic",
+     "reason": "source has no compound/isolation flag"
+    }
+   ]
+  },
+  {
+   "id": "band-pallof-press",
+   "name": "Band Pallof Press",
+   "confidence": 0.9,
+   "review": [
+    {
+     "column": "all",
+     "reason": "new authored exercise: confirm classification and instructions"
+    }
+   ]
+  },
+  {
+   "id": "banded-ankle-dorsiflexion",
+   "name": "Banded Ankle Dorsiflexion",
+   "confidence": 0.9,
+   "review": [
+    {
+     "column": "all",
+     "reason": "new authored exercise: confirm classification and instructions"
+    }
+   ]
+  },
+  {
+   "id": "banded-ankle-eversion",
+   "name": "Banded Ankle Eversion",
+   "confidence": 0.9,
+   "review": [
+    {
+     "column": "all",
+     "reason": "new authored exercise: confirm classification and instructions"
+    }
+   ]
+  },
+  {
+   "id": "banded-ankle-inversion",
+   "name": "Banded Ankle Inversion",
+   "confidence": 0.9,
+   "review": [
+    {
+     "column": "all",
+     "reason": "new authored exercise: confirm classification and instructions"
+    }
+   ]
+  },
+  {
+   "id": "banded-forearm-pronation",
+   "name": "Banded Forearm Pronation",
+   "confidence": 0.9,
+   "review": [
+    {
+     "column": "all",
+     "reason": "new authored exercise: confirm classification and instructions"
+    }
+   ]
+  },
+  {
+   "id": "banded-forearm-supination",
+   "name": "Banded Forearm Supination",
+   "confidence": 0.9,
+   "review": [
+    {
+     "column": "all",
+     "reason": "new authored exercise: confirm classification and instructions"
+    }
+   ]
+  },
+  {
+   "id": "banded-lateral-walk",
+   "name": "Banded Lateral Walk",
+   "confidence": 0.9,
+   "review": [
+    {
+     "column": "all",
+     "reason": "new authored exercise: confirm classification and instructions"
+    }
+   ]
+  },
+  {
+   "id": "banded-neck-lateral-flexion",
+   "name": "Banded Neck Lateral Flexion",
+   "confidence": 0.9,
+   "review": [
+    {
+     "column": "all",
+     "reason": "new authored exercise: confirm classification and instructions"
+    }
+   ]
+  },
+  {
+   "id": "banded-neck-rotation",
+   "name": "Banded Neck Rotation",
+   "confidence": 0.9,
+   "review": [
+    {
+     "column": "all",
+     "reason": "new authored exercise: confirm classification and instructions"
+    }
+   ]
+  },
+  {
+   "id": "banded-psoas-march",
+   "name": "Banded Psoas March",
+   "confidence": 0.9,
+   "review": [
+    {
+     "column": "all",
+     "reason": "new authored exercise: confirm classification and instructions"
+    }
+   ]
+  },
+  {
+   "id": "banded-radial-deviation",
+   "name": "Banded Radial Deviation",
+   "confidence": 0.9,
+   "review": [
+    {
+     "column": "all",
+     "reason": "new authored exercise: confirm classification and instructions"
+    }
+   ]
+  },
+  {
+   "id": "banded-split-squat",
+   "name": "Banded Split Squat",
+   "confidence": 0.9,
+   "review": [
+    {
+     "column": "all",
+     "reason": "new authored exercise: confirm classification and instructions"
+    }
+   ]
+  },
+  {
+   "id": "banded-ulnar-deviation",
+   "name": "Banded Ulnar Deviation",
+   "confidence": 0.9,
+   "review": [
+    {
+     "column": "all",
+     "reason": "new authored exercise: confirm classification and instructions"
+    }
+   ]
+  },
+  {
+   "id": "cable-ankle-eversion",
+   "name": "Cable Ankle Eversion",
+   "confidence": 0.9,
+   "review": [
+    {
+     "column": "all",
+     "reason": "new authored exercise: confirm classification and instructions"
+    }
+   ]
+  },
+  {
+   "id": "cable-ankle-inversion",
+   "name": "Cable Ankle Inversion",
+   "confidence": 0.9,
+   "review": [
+    {
+     "column": "all",
+     "reason": "new authored exercise: confirm classification and instructions"
+    }
+   ]
+  },
+  {
+   "id": "cable-hip-flexion",
+   "name": "Cable Hip Flexion",
+   "confidence": 0.9,
+   "review": [
+    {
+     "column": "all",
+     "reason": "new authored exercise: confirm classification and instructions"
+    }
+   ]
+  },
+  {
+   "id": "cable-radial-deviation",
+   "name": "Cable Radial Deviation",
+   "confidence": 0.9,
+   "review": [
+    {
+     "column": "all",
+     "reason": "new authored exercise: confirm classification and instructions"
+    }
+   ]
+  },
+  {
+   "id": "cable-ulnar-deviation",
+   "name": "Cable Ulnar Deviation",
+   "confidence": 0.9,
+   "review": [
+    {
+     "column": "all",
+     "reason": "new authored exercise: confirm classification and instructions"
+    }
+   ]
+  },
+  {
+   "id": "clamshell",
+   "name": "Clamshell",
+   "confidence": 0.9,
+   "review": [
+    {
+     "column": "all",
+     "reason": "new authored exercise: confirm classification and instructions"
+    }
+   ]
+  },
+  {
+   "id": "copenhagen-plank",
+   "name": "Copenhagen Plank",
+   "confidence": 0.9,
+   "review": [
+    {
+     "column": "all",
+     "reason": "new authored exercise: confirm classification and instructions"
+    }
+   ]
+  },
+  {
+   "id": "cossack-squat",
+   "name": "Cossack Squat",
+   "confidence": 0.9,
+   "review": [
+    {
+     "column": "all",
+     "reason": "new authored exercise: confirm classification and instructions"
+    }
+   ]
+  },
+  {
+   "id": "doorway-row",
+   "name": "Doorway Row",
+   "confidence": 0.9,
+   "review": [
+    {
+     "column": "all",
+     "reason": "new authored exercise: confirm classification and instructions"
+    }
+   ]
+  },
+  {
+   "id": "dumbbell-radial-deviation",
+   "name": "Dumbbell Radial Deviation",
+   "confidence": 0.9,
+   "review": [
+    {
+     "column": "all",
+     "reason": "new authored exercise: confirm classification and instructions"
+    }
+   ]
+  },
+  {
+   "id": "dumbbell-ulnar-deviation",
+   "name": "Dumbbell Ulnar Deviation",
+   "confidence": 0.9,
+   "review": [
+    {
+     "column": "all",
+     "reason": "new authored exercise: confirm classification and instructions"
+    }
+   ]
+  },
+  {
+   "id": "eccentric-pull-up",
+   "name": "Eccentric Pull-Up",
+   "confidence": 0.9,
+   "review": [
+    {
+     "column": "all",
+     "reason": "new authored exercise: confirm classification and instructions"
+    }
+   ]
+  },
+  {
+   "id": "fingertip-plank",
+   "name": "Fingertip Plank",
+   "confidence": 0.9,
+   "review": [
+    {
+     "column": "all",
+     "reason": "new authored exercise: confirm classification and instructions"
+    }
+   ]
+  },
+  {
+   "id": "fire-hydrant",
+   "name": "Fire Hydrant",
+   "confidence": 0.9,
+   "review": [
+    {
+     "column": "all",
+     "reason": "new authored exercise: confirm classification and instructions"
+    }
+   ]
+  },
+  {
+   "id": "hand-open-close",
+   "name": "Hand Open and Close",
+   "confidence": 0.9,
+   "review": [
+    {
+     "column": "all",
+     "reason": "new authored exercise: confirm classification and instructions"
+    }
+   ]
+  },
+  {
+   "id": "heel-walk",
+   "name": "Heel Walk",
+   "confidence": 0.9,
+   "review": [
+    {
+     "column": "all",
+     "reason": "new authored exercise: confirm classification and instructions"
+    }
+   ]
+  },
+  {
+   "id": "isometric-ankle-eversion",
+   "name": "Isometric Ankle Eversion",
+   "confidence": 0.9,
+   "review": [
+    {
+     "column": "all",
+     "reason": "new authored exercise: confirm classification and instructions"
+    }
+   ]
+  },
+  {
+   "id": "isometric-ankle-inversion",
+   "name": "Isometric Ankle Inversion",
+   "confidence": 0.9,
+   "review": [
+    {
+     "column": "all",
+     "reason": "new authored exercise: confirm classification and instructions"
+    }
+   ]
+  },
+  {
+   "id": "isometric-neck-rotation",
+   "name": "Isometric Neck Rotation",
+   "confidence": 0.9,
+   "review": [
+    {
+     "column": "all",
+     "reason": "new authored exercise: confirm classification and instructions"
+    }
+   ]
+  },
+  {
+   "id": "kettlebell-tibialis-raise",
+   "name": "Kettlebell Tibialis Raise",
+   "confidence": 0.9,
+   "review": [
+    {
+     "column": "all",
+     "reason": "new authored exercise: confirm classification and instructions"
+    }
+   ]
+  },
+  {
+   "id": "kneeling-shin-stretch",
+   "name": "Kneeling Shin Stretch",
+   "confidence": 0.9,
+   "review": [
+    {
+     "column": "all",
+     "reason": "new authored exercise: confirm classification and instructions"
+    }
+   ]
+  },
+  {
+   "id": "lateral-lunge",
+   "name": "Lateral Lunge",
+   "confidence": 0.9,
+   "review": [
+    {
+     "column": "all",
+     "reason": "new authored exercise: confirm classification and instructions"
+    }
+   ]
+  },
+  {
+   "id": "legless-rope-climb",
+   "name": "Legless Rope Climb",
+   "confidence": 0.9,
+   "review": [
+    {
+     "column": "all",
+     "reason": "new authored exercise: confirm classification and instructions"
+    }
+   ]
+  },
+  {
+   "id": "ninety-ninety-hip-switch",
+   "name": "90/90 Hip Switch",
+   "confidence": 0.9,
+   "review": [
+    {
+     "column": "all",
+     "reason": "new authored exercise: confirm classification and instructions"
+    }
+   ]
+  },
+  {
+   "id": "nordic-hamstring-curl",
+   "name": "Nordic Hamstring Curl",
+   "confidence": 0.9,
+   "review": [
+    {
+     "column": "all",
+     "reason": "new authored exercise: confirm classification and instructions"
+    }
+   ]
+  },
+  {
+   "id": "offset-dumbbell-pronation",
+   "name": "Offset Dumbbell Pronation",
+   "confidence": 0.9,
+   "review": [
+    {
+     "column": "all",
+     "reason": "new authored exercise: confirm classification and instructions"
+    }
+   ]
+  },
+  {
+   "id": "offset-dumbbell-supination",
+   "name": "Offset Dumbbell Supination",
+   "confidence": 0.9,
+   "review": [
+    {
+     "column": "all",
+     "reason": "new authored exercise: confirm classification and instructions"
+    }
+   ]
+  },
+  {
+   "id": "prone-lat-pulldown",
+   "name": "Prone Lat Pulldown",
+   "confidence": 0.9,
+   "review": [
+    {
+     "column": "all",
+     "reason": "new authored exercise: confirm classification and instructions"
+    }
+   ]
+  },
+  {
+   "id": "push-up-plus",
+   "name": "Push-Up Plus",
+   "confidence": 0.9,
+   "review": [
+    {
+     "column": "all",
+     "reason": "new authored exercise: confirm classification and instructions"
+    }
+   ]
+  },
+  {
+   "id": "reverse-clamshell",
+   "name": "Reverse Clamshell",
+   "confidence": 0.9,
+   "review": [
+    {
+     "column": "all",
+     "reason": "new authored exercise: confirm classification and instructions"
+    }
+   ]
+  },
+  {
+   "id": "safety-bar-squat",
+   "name": "Safety Bar Squat",
+   "confidence": 0.9,
+   "review": [
+    {
+     "column": "all",
+     "reason": "new authored exercise: confirm classification and instructions"
+    }
+   ]
+  },
+  {
+   "id": "scapular-dip",
+   "name": "Scapular Dip",
+   "confidence": 0.9,
+   "review": [
+    {
+     "column": "all",
+     "reason": "new authored exercise: confirm classification and instructions"
+    }
+   ]
+  },
+  {
+   "id": "seated-banded-hip-external-rotation",
+   "name": "Seated Banded Hip External Rotation",
+   "confidence": 0.9,
+   "review": [
+    {
+     "column": "all",
+     "reason": "new authored exercise: confirm classification and instructions"
+    }
+   ]
+  },
+  {
+   "id": "seated-banded-hip-internal-rotation",
+   "name": "Seated Banded Hip Internal Rotation",
+   "confidence": 0.9,
+   "review": [
+    {
+     "column": "all",
+     "reason": "new authored exercise: confirm classification and instructions"
+    }
+   ]
+  },
+  {
+   "id": "seated-dumbbell-toe-raise",
+   "name": "Seated Dumbbell Toe Raise",
+   "confidence": 0.9,
+   "review": [
+    {
+     "column": "all",
+     "reason": "new authored exercise: confirm classification and instructions"
+    }
+   ]
+  },
+  {
+   "id": "seated-straight-leg-raise",
+   "name": "Seated Straight-Leg Raise",
+   "confidence": 0.9,
+   "review": [
+    {
+     "column": "all",
+     "reason": "new authored exercise: confirm classification and instructions"
+    }
+   ]
+  },
+  {
+   "id": "self-resisted-biceps-curl",
+   "name": "Self-Resisted Biceps Curl",
+   "confidence": 0.9,
+   "review": [
+    {
+     "column": "all",
+     "reason": "new authored exercise: confirm classification and instructions"
+    }
+   ]
+  },
+  {
+   "id": "side-lying-dumbbell-internal-rotation",
+   "name": "Side-Lying Dumbbell Internal Rotation",
+   "confidence": 0.9,
+   "review": [
+    {
+     "column": "all",
+     "reason": "new authored exercise: confirm classification and instructions"
+    }
+   ]
+  },
+  {
+   "id": "side-lying-hip-abduction",
+   "name": "Side-Lying Hip Abduction",
+   "confidence": 0.9,
+   "review": [
+    {
+     "column": "all",
+     "reason": "new authored exercise: confirm classification and instructions"
+    }
+   ]
+  },
+  {
+   "id": "standing-banded-hip-flexion",
+   "name": "Standing Banded Hip Flexion",
+   "confidence": 0.9,
+   "review": [
+    {
+     "column": "all",
+     "reason": "new authored exercise: confirm classification and instructions"
+    }
+   ]
+  },
+  {
+   "id": "standing-cable-hip-abduction",
+   "name": "Standing Cable Hip Abduction",
+   "confidence": 0.9,
+   "review": [
+    {
+     "column": "all",
+     "reason": "new authored exercise: confirm classification and instructions"
+    }
+   ]
+  },
+  {
+   "id": "standing-knee-drive",
+   "name": "Standing Knee Drive",
+   "confidence": 0.9,
+   "review": [
+    {
+     "column": "all",
+     "reason": "new authored exercise: confirm classification and instructions"
+    }
+   ]
+  },
+  {
+   "id": "suitcase-carry",
+   "name": "Suitcase Carry",
+   "confidence": 0.9,
+   "review": [
+    {
+     "column": "all",
+     "reason": "new authored exercise: confirm classification and instructions"
+    }
+   ]
+  },
+  {
+   "id": "supine-neck-rotation",
+   "name": "Supine Neck Rotation",
+   "confidence": 0.9,
+   "review": [
+    {
+     "column": "all",
+     "reason": "new authored exercise: confirm classification and instructions"
+    }
+   ]
+  },
+  {
+   "id": "wall-slide",
+   "name": "Wall Slide",
+   "confidence": 0.9,
+   "review": [
+    {
+     "column": "all",
+     "reason": "new authored exercise: confirm classification and instructions"
+    }
+   ]
+  },
+  {
+   "id": "wall-tibialis-raise",
+   "name": "Wall Tibialis Raise",
+   "confidence": 0.9,
+   "review": [
+    {
+     "column": "all",
+     "reason": "new authored exercise: confirm classification and instructions"
+    }
+   ]
+  },
+  {
+   "id": "zercher-carry",
+   "name": "Zercher Carry",
+   "confidence": 0.9,
+   "review": [
+    {
+     "column": "all",
+     "reason": "new authored exercise: confirm classification and instructions"
+    }
+   ]
+  },
+  {
+   "id": "bar-facing-burpee",
+   "name": "Bar-facing burpee",
+   "confidence": 0.92,
+   "review": [
+    {
+     "column": "instructions",
+     "reason": "lexicon movement: one-line cue only, needs full instructions"
+    }
+   ]
+  },
+  {
+   "id": "bar-hop",
+   "name": "Lateral bar hop",
+   "confidence": 0.92,
+   "review": [
+    {
+     "column": "instructions",
+     "reason": "lexicon movement: one-line cue only, needs full instructions"
+    }
+   ]
+  },
+  {
+   "id": "bear-crawl",
+   "name": "Bear crawl",
+   "confidence": 0.92,
+   "review": [
+    {
+     "column": "instructions",
+     "reason": "lexicon movement: one-line cue only, needs full instructions"
+    }
+   ]
+  },
+  {
+   "id": "bike",
+   "name": "Bike",
+   "confidence": 0.92,
+   "review": [
+    {
+     "column": "instructions",
+     "reason": "split from air-bike (different equipment); needs full instructions"
+    }
+   ]
+  },
+  {
+   "id": "bike-distance",
+   "name": "Bike for distance",
+   "confidence": 0.92,
+   "review": [
+    {
+     "column": "instructions",
+     "reason": "split from air-bike (different equipment); needs full instructions"
+    }
+   ]
+  },
+  {
+   "id": "bike-sprint",
+   "name": "Bike sprint",
+   "confidence": 0.92,
+   "review": [
+    {
+     "column": "instructions",
+     "reason": "split from air-bike (different equipment); needs full instructions"
+    }
+   ]
+  },
+  {
+   "id": "box-step-up",
+   "name": "Box step-up",
+   "confidence": 0.92,
+   "review": [
+    {
+     "column": "instructions",
+     "reason": "split from dumbbell-step-ups (different equipment); needs full instructions"
+    }
+   ]
+  },
+  {
+   "id": "broad-jump",
+   "name": "Broad jump",
+   "confidence": 0.92,
+   "review": [
+    {
+     "column": "instructions",
+     "reason": "lexicon movement: one-line cue only, needs full instructions"
+    }
+   ]
+  },
+  {
+   "id": "burpee",
+   "name": "Burpee",
+   "confidence": 0.92,
+   "review": [
+    {
+     "column": "instructions",
+     "reason": "lexicon movement: one-line cue only, needs full instructions"
+    }
+   ]
+  },
+  {
+   "id": "burpee-over-dumbbell",
+   "name": "Burpee over the dumbbell",
+   "confidence": 0.92,
+   "review": [
+    {
+     "column": "instructions",
+     "reason": "lexicon movement: one-line cue only, needs full instructions"
+    }
+   ]
+  },
+  {
+   "id": "burpee-over-rower",
+   "name": "Burpee over the rower",
+   "confidence": 0.92,
+   "review": [
+    {
+     "column": "instructions",
+     "reason": "lexicon movement: one-line cue only, needs full instructions"
+    }
+   ]
+  },
+  {
+   "id": "burpee-to-target",
+   "name": "Burpee to a target",
+   "confidence": 0.92,
+   "review": [
+    {
+     "column": "instructions",
+     "reason": "lexicon movement: one-line cue only, needs full instructions"
+    }
+   ]
+  },
+  {
+   "id": "dead-hang",
+   "name": "Dead hang",
+   "confidence": 0.92,
+   "review": [
+    {
+     "column": "instructions",
+     "reason": "lexicon movement: one-line cue only, needs full instructions"
+    }
+   ]
+  },
+  {
+   "id": "devils-press",
+   "name": "Devil's press",
+   "confidence": 0.92,
+   "review": [
+    {
+     "column": "instructions",
+     "reason": "lexicon movement: one-line cue only, needs full instructions"
+    }
+   ]
+  },
+  {
+   "id": "dumbbell-burpee-deadlift",
+   "name": "Dumbbell burpee deadlift",
+   "confidence": 0.92,
+   "review": [
+    {
+     "column": "instructions",
+     "reason": "lexicon movement: one-line cue only, needs full instructions"
+    }
+   ]
+  },
+  {
+   "id": "dumbbell-clean-and-jerk",
+   "name": "Dumbbell clean and jerk",
+   "confidence": 0.92,
+   "review": [
+    {
+     "column": "instructions",
+     "reason": "split from one-arm-kettlebell-clean-and-jerk (different equipment); needs full instructions"
+    }
+   ]
+  },
+  {
+   "id": "dumbbell-deadlift",
+   "name": "Dumbbell deadlift",
+   "confidence": 0.92,
+   "review": [
+    {
+     "column": "instructions",
+     "reason": "split from barbell-deadlift (different equipment); needs full instructions"
+    }
+   ]
+  },
+  {
+   "id": "dumbbell-overhead-squat",
+   "name": "Dumbbell overhead squat",
+   "confidence": 0.92,
+   "review": [
+    {
+     "column": "instructions",
+     "reason": "split from one-arm-overhead-kettlebell-squats (different equipment); needs full instructions"
+    }
+   ]
+  },
+  {
+   "id": "dumbbell-snatch",
+   "name": "Dumbbell snatch",
+   "confidence": 0.92,
+   "review": [
+    {
+     "column": "instructions",
+     "reason": "split from one-arm-kettlebell-snatch (different equipment); needs full instructions"
+    }
+   ]
+  },
+  {
+   "id": "dumbbell-swing",
+   "name": "Dumbbell swing",
+   "confidence": 0.92,
+   "review": [
+    {
+     "column": "instructions",
+     "reason": "split from one-arm-kettlebell-swings (different equipment); needs full instructions"
+    }
+   ]
+  },
+  {
+   "id": "dumbbell-thruster",
+   "name": "Dumbbell thruster",
+   "confidence": 0.92,
+   "review": [
+    {
+     "column": "instructions",
+     "reason": "split from kettlebell-thruster (different equipment); needs full instructions"
+    }
+   ]
+  },
+  {
+   "id": "farmers-carry",
+   "name": "Farmers carry",
+   "confidence": 0.92,
+   "review": [
+    {
+     "column": "instructions",
+     "reason": "split from farmers-walk (different equipment); needs full instructions"
+    }
+   ]
+  },
+  {
+   "id": "ghd-sit-up",
+   "name": "GHD sit-up",
+   "confidence": 0.92,
+   "review": [
+    {
+     "column": "instructions",
+     "reason": "lexicon movement: one-line cue only, needs full instructions"
+    }
+   ]
+  },
+  {
+   "id": "goblet-carry",
+   "name": "Goblet carry",
+   "confidence": 0.92,
+   "review": [
+    {
+     "column": "instructions",
+     "reason": "split from farmers-walk (different equipment); needs full instructions"
+    }
+   ]
+  },
+  {
+   "id": "handstand-hold",
+   "name": "Handstand hold",
+   "confidence": 0.92,
+   "review": [
+    {
+     "column": "instructions",
+     "reason": "lexicon movement: one-line cue only, needs full instructions"
+    }
+   ]
+  },
+  {
+   "id": "handstand-walk",
+   "name": "Handstand walk",
+   "confidence": 0.92,
+   "review": [
+    {
+     "column": "instructions",
+     "reason": "lexicon movement: one-line cue only, needs full instructions"
+    }
+   ]
+  },
+  {
+   "id": "hanging-l-sit",
+   "name": "Hanging L-sit",
+   "confidence": 0.92,
+   "review": [
+    {
+     "column": "instructions",
+     "reason": "lexicon movement: one-line cue only, needs full instructions"
+    }
+   ]
+  },
+  {
+   "id": "hollow-hold",
+   "name": "Hollow hold",
+   "confidence": 0.92,
+   "review": [
+    {
+     "column": "instructions",
+     "reason": "lexicon movement: one-line cue only, needs full instructions"
+    }
+   ]
+  },
+  {
+   "id": "jumping-jack",
+   "name": "Jumping jack",
+   "confidence": 0.92,
+   "review": [
+    {
+     "column": "instructions",
+     "reason": "lexicon movement: one-line cue only, needs full instructions"
+    }
+   ]
+  },
+  {
+   "id": "knees-to-elbows",
+   "name": "Knees-to-elbows",
+   "confidence": 0.92,
+   "review": [
+    {
+     "column": "instructions",
+     "reason": "lexicon movement: one-line cue only, needs full instructions"
+    }
+   ]
+  },
+  {
+   "id": "l-sit",
+   "name": "L-sit",
+   "confidence": 0.92,
+   "review": [
+    {
+     "column": "instructions",
+     "reason": "lexicon movement: one-line cue only, needs full instructions"
+    }
+   ]
+  },
+  {
+   "id": "medicine-ball-clean",
+   "name": "Medicine-ball clean",
+   "confidence": 0.92,
+   "review": [
+    {
+     "column": "instructions",
+     "reason": "lexicon movement: one-line cue only, needs full instructions"
+    }
+   ]
+  },
+  {
+   "id": "muscle-up-wod",
+   "name": "Muscle-up",
+   "confidence": 0.92,
+   "review": [
+    {
+     "column": "instructions",
+     "reason": "split from kipping-muscle-up (different equipment); needs full instructions"
+    }
+   ]
+  },
+  {
+   "id": "pistol",
+   "name": "Single-leg squat",
+   "confidence": 0.92,
+   "review": [
+    {
+     "column": "instructions",
+     "reason": "split from kettlebell-pistol-squat (different equipment); needs full instructions"
+    }
+   ]
+  },
+  {
+   "id": "renegade-row",
+   "name": "Renegade row",
+   "confidence": 0.92,
+   "review": [
+    {
+     "column": "instructions",
+     "reason": "split from alternating-renegade-row (different equipment); needs full instructions"
+    }
+   ]
+  },
+  {
+   "id": "ring-push-up",
+   "name": "Ring push-up",
+   "confidence": 0.92,
+   "review": [
+    {
+     "column": "instructions",
+     "reason": "split from pushups (different equipment); needs full instructions"
+    }
+   ]
+  },
+  {
+   "id": "ring-row",
+   "name": "Ring row",
+   "confidence": 0.92,
+   "review": [
+    {
+     "column": "instructions",
+     "reason": "split from bodyweight-mid-row (different equipment); needs full instructions"
+    }
+   ]
+  },
+  {
+   "id": "ring-support",
+   "name": "Ring support hold",
+   "confidence": 0.92,
+   "review": [
+    {
+     "column": "instructions",
+     "reason": "lexicon movement: one-line cue only, needs full instructions"
+    }
+   ]
+  },
+  {
+   "id": "run",
+   "name": "Run",
+   "confidence": 0.92,
+   "review": [
+    {
+     "column": "instructions",
+     "reason": "lexicon movement: one-line cue only, needs full instructions"
+    }
+   ]
+  },
+  {
+   "id": "shoulder-tap",
+   "name": "Handstand shoulder tap",
+   "confidence": 0.92,
+   "review": [
+    {
+     "column": "instructions",
+     "reason": "lexicon movement: one-line cue only, needs full instructions"
+    }
+   ]
+  },
+  {
+   "id": "shuttle-run",
+   "name": "Shuttle run",
+   "confidence": 0.92,
+   "review": [
+    {
+     "column": "instructions",
+     "reason": "lexicon movement: one-line cue only, needs full instructions"
+    }
+   ]
+  },
+  {
+   "id": "ski",
+   "name": "Ski",
+   "confidence": 0.92,
+   "review": [
+    {
+     "column": "instructions",
+     "reason": "lexicon movement: one-line cue only, needs full instructions"
+    }
+   ]
+  },
+  {
+   "id": "ski-distance",
+   "name": "Ski for distance",
+   "confidence": 0.92,
+   "review": [
+    {
+     "column": "instructions",
+     "reason": "lexicon movement: one-line cue only, needs full instructions"
+    }
+   ]
+  },
+  {
+   "id": "strict-muscle-up",
+   "name": "Strict muscle-up",
+   "confidence": 0.92,
+   "review": [
+    {
+     "column": "instructions",
+     "reason": "split from muscle-up (different equipment); needs full instructions"
+    }
+   ]
+  },
+  {
+   "id": "swim",
+   "name": "Swim",
+   "confidence": 0.92,
+   "review": [
+    {
+     "column": "instructions",
+     "reason": "lexicon movement: one-line cue only, needs full instructions"
+    }
+   ]
+  },
+  {
+   "id": "thruster",
+   "name": "Thruster",
+   "confidence": 0.92,
+   "review": [
+    {
+     "column": "instructions",
+     "reason": "split from kettlebell-thruster (different equipment); needs full instructions"
+    }
+   ]
+  },
+  {
+   "id": "toes-to-bar",
+   "name": "Toes-to-bar",
+   "confidence": 0.92,
+   "review": [
+    {
+     "column": "instructions",
+     "reason": "lexicon movement: one-line cue only, needs full instructions"
+    }
+   ]
+  },
+  {
+   "id": "v-up",
+   "name": "V-up",
+   "confidence": 0.92,
+   "review": [
+    {
+     "column": "instructions",
+     "reason": "lexicon movement: one-line cue only, needs full instructions"
+    }
+   ]
+  },
+  {
+   "id": "wall-ball",
+   "name": "Wall-ball shot",
+   "confidence": 0.92,
+   "review": [
+    {
+     "column": "instructions",
+     "reason": "lexicon movement: one-line cue only, needs full instructions"
+    }
+   ]
+  },
+  {
+   "id": "wall-sit",
+   "name": "Wall sit",
+   "confidence": 0.92,
+   "review": [
+    {
+     "column": "instructions",
+     "reason": "lexicon movement: one-line cue only, needs full instructions"
+    }
+   ]
+  },
+  {
+   "id": "wall-walk",
+   "name": "Wall walk",
+   "confidence": 0.92,
+   "review": [
+    {
+     "column": "instructions",
+     "reason": "lexicon movement: one-line cue only, needs full instructions"
+    }
+   ]
+  },
+  {
+   "id": "weighted-sit-up",
+   "name": "Weighted sit-up",
+   "confidence": 0.92,
+   "review": [
+    {
+     "column": "instructions",
+     "reason": "split from sit-up (different equipment); needs full instructions"
+    }
+   ]
+  },
+  {
+   "id": "windshield-wiper",
+   "name": "Windshield wiper",
+   "confidence": 0.92,
+   "review": [
+    {
+     "column": "instructions",
+     "reason": "lexicon movement: one-line cue only, needs full instructions"
+    }
+   ]
+  }
+ ],
+ "confidenceBuckets": {
+  "high": 895,
+  "medium": 101,
+  "low": 1
+ },
+ "unpatterned": [
+  "3-4-sit-up",
+  "90-90-hamstring",
+  "ab-crunch-machine",
+  "ab-roller",
+  "adductor",
+  "adductor-groin",
+  "all-fours-quad-stretch",
+  "alternate-heel-touchers",
+  "ankle-circles",
+  "ankle-on-the-knee",
+  "anterior-tibialis-smr",
+  "arm-circles",
+  "balance-board",
+  "band-hip-adductions",
+  "banded-ankle-dorsiflexion",
+  "banded-ankle-eversion",
+  "banded-ankle-inversion",
+  "banded-forearm-pronation",
+  "banded-forearm-supination",
+  "banded-lateral-walk",
+  "banded-neck-lateral-flexion",
+  "banded-neck-rotation",
+  "banded-psoas-march",
+  "banded-radial-deviation",
+  "banded-ulnar-deviation",
+  "barbell-ab-rollout",
+  "barbell-ab-rollout-on-knees",
+  "barbell-rollout-from-bench",
+  "barbell-seated-calf-raise",
+  "barbell-side-bend",
+  "behind-head-chest-stretch",
+  "bent-knee-hip-raise",
+  "bosu-ball-cable-crunch-with-side-bends",
+  "bottoms-up",
+  "brachialis-smr",
+  "butt-ups",
+  "cable-ankle-eversion",
+  "cable-ankle-inversion",
+  "cable-crunch",
+  "cable-hip-flexion",
+  "cable-judo-flip",
+  "cable-radial-deviation",
+  "cable-reverse-crunch",
+  "cable-seated-crunch",
+  "cable-ulnar-deviation",
+  "calf-press",
+  "calf-raise-on-a-dumbbell",
+  "calf-raises-with-bands",
+  "calf-stretch-elbows-against-wall",
+  "calf-stretch-hands-against-wall",
+  "calves-smr",
+  "carioca-quick-step",
+  "cat-stretch",
+  "chair-leg-extended-stretch",
+  "chair-lower-back-stretch",
+  "chair-upper-body-stretch",
+  "chest-and-front-of-shoulder-stretch",
+  "chest-stretch-on-stability-ball",
+  "childs-pose",
+  "chin-to-chest-stretch",
+  "clamshell",
+  "cocoons",
+  "copenhagen-plank",
+  "cross-body-crunch",
+  "crossover-reverse-lunge",
+  "crucifix",
+  "crunch-hands-overhead",
+  "crunch-legs-on-exercise-ball",
+  "crunches",
+  "dancers-stretch",
+  "dead-bug",
+  "decline-crunch",
+  "decline-reverse-crunch",
+  "donkey-calf-raises",
+  "dumbbell-radial-deviation",
+  "dumbbell-seated-one-leg-calf-raise",
+  "dumbbell-side-bend",
+  "dumbbell-ulnar-deviation",
+  "dynamic-back-stretch",
+  "dynamic-chest-stretch",
+  "elbow-circles",
+  "elbow-to-knee",
+  "elbows-back",
+  "exercise-ball-crunch",
+  "exercise-ball-pull-in",
+  "fingertip-plank",
+  "fire-hydrant",
+  "flat-bench-leg-pull-in",
+  "flat-bench-lying-leg-raise",
+  "foot-smr",
+  "frog-hops",
+  "frog-sit-ups",
+  "front-leg-raises",
+  "ghd-sit-up",
+  "groin-and-back-stretch",
+  "groiners",
+  "hamstring-smr",
+  "hamstring-stretch",
+  "hand-open-close",
+  "hanging-leg-raise",
+  "hanging-pike",
+  "hip-circles-prone",
+  "hollow-hold",
+  "hug-a-ball",
+  "hug-knees-to-chest",
+  "iliotibial-tract-smr",
+  "inchworm",
+  "intermediate-groin-stretch",
+  "intermediate-hip-flexor-and-quad-stretch",
+  "iron-crosses-stretch",
+  "isometric-ankle-eversion",
+  "isometric-ankle-inversion",
+  "isometric-neck-exercise-front-and-back",
+  "isometric-neck-exercise-sides",
+  "isometric-neck-rotation",
+  "it-band-and-glute-stretch",
+  "jackknife-sit-up",
+  "janda-sit-up",
+  "kettlebell-figure-8",
+  "kettlebell-halo",
+  "kettlebell-pass-between-the-legs",
+  "kettlebell-tibialis-raise",
+  "knee-across-the-body",
+  "knee-circles",
+  "knee-hip-raise-on-parallel-bars",
+  "kneeling-forearm-stretch",
+  "kneeling-hip-flexor",
+  "kneeling-shin-stretch",
+  "knees-to-elbows",
+  "l-sit",
+  "latissimus-dorsi-smr",
+  "leg-pull-in",
+  "leg-up-hamstring-stretch",
+  "looking-at-ceiling",
+  "lower-back-curl",
+  "lower-back-smr",
+  "lying-bent-leg-groin",
+  "lying-crossover",
+  "lying-face-down-plate-neck-resistance",
+  "lying-face-up-plate-neck-resistance",
+  "lying-glute",
+  "lying-hamstring",
+  "lying-prone-quadriceps",
+  "man-maker",
+  "middle-back-stretch",
+  "neck-smr",
+  "ninety-ninety-hip-switch",
+  "offset-dumbbell-pronation",
+  "offset-dumbbell-supination",
+  "on-your-back-quad-stretch",
+  "on-your-side-quad-stretch",
+  "one-arm-against-wall",
+  "one-arm-medicine-ball-slam",
+  "one-half-locust",
+  "one-handed-hang",
+  "one-knee-to-chest",
+  "otis-up",
+  "overhead-lat",
+  "overhead-stretch",
+  "overhead-triceps",
+  "pelvic-tilt-into-bridge",
+  "peroneals-smr",
+  "peroneals-stretch",
+  "piriformis-smr",
+  "plank",
+  "plate-overhead",
+  "posterior-tibialis-stretch",
+  "push-up-plus",
+  "pyramid",
+  "quad-stretch",
+  "quadriceps-smr",
+  "rear-leg-raises",
+  "reverse-clamshell",
+  "reverse-crunch",
+  "rhomboids-smr",
+  "rocking-standing-calf-raise",
+  "rope-crunch",
+  "round-the-world-shoulder-stretch",
+  "runners-stretch",
+  "scapular-dip",
+  "scissor-kick",
+  "seated-banded-hip-external-rotation",
+  "seated-banded-hip-internal-rotation",
+  "seated-biceps",
+  "seated-calf-raise",
+  "seated-calf-stretch",
+  "seated-dumbbell-toe-raise",
+  "seated-flat-bench-leg-pull-in",
+  "seated-floor-hamstring-stretch",
+  "seated-front-deltoid",
+  "seated-glute",
+  "seated-hamstring",
+  "seated-hamstring-and-calf-stretch",
+  "seated-head-harness-neck-resistance",
+  "seated-leg-tucks",
+  "seated-overhead-stretch",
+  "seated-straight-leg-raise",
+  "self-resisted-biceps-curl",
+  "shoot-through",
+  "shoulder-circles",
+  "shoulder-raise",
+  "shoulder-stretch",
+  "shoulder-tap",
+  "side-bridge",
+  "side-jackknife",
+  "side-leg-raises",
+  "side-lying-dumbbell-internal-rotation",
+  "side-lying-floor-stretch",
+  "side-lying-groin-stretch",
+  "side-lying-hip-abduction",
+  "side-neck-stretch",
+  "side-wrist-pull",
+  "single-dumbbell-raise",
+  "sit-squats",
+  "sit-up",
+  "skin-the-cat",
+  "smith-machine-calf-raise",
+  "smith-machine-hip-raise",
+  "smith-machine-reverse-calf-raises",
+  "spell-caster",
+  "spinal-stretch",
+  "split-squats",
+  "standing-banded-hip-flexion",
+  "standing-barbell-calf-raise",
+  "standing-biceps-stretch",
+  "standing-cable-hip-abduction",
+  "standing-cable-lift",
+  "standing-calf-raises",
+  "standing-dumbbell-calf-raise",
+  "standing-elevated-quad-stretch",
+  "standing-gastrocnemius-calf-stretch",
+  "standing-hamstring-and-calf-stretch",
+  "standing-hip-circles",
+  "standing-hip-flexors",
+  "standing-knee-drive",
+  "standing-lateral-stretch",
+  "standing-pelvic-tilt",
+  "standing-rope-crunch",
+  "standing-soleus-and-achilles-stretch",
+  "standing-toe-touches",
+  "stomach-vacuum",
+  "superman",
+  "supine-neck-rotation",
+  "supine-one-arm-overhead-throw",
+  "supine-two-arm-overhead-throw",
+  "suspended-fallout",
+  "suspended-reverse-crunch",
+  "the-straddle",
+  "thigh-abductor",
+  "thigh-adductor",
+  "toe-touchers",
+  "toes-to-bar",
+  "tricep-side-stretch",
+  "triceps-stretch",
+  "tuck-crunch",
+  "up-down",
+  "upper-back-leg-grab",
+  "upper-back-stretch",
+  "upward-stretch",
+  "v-up",
+  "wall-slide",
+  "wall-tibialis-raise",
+  "weighted-ball-side-bend",
+  "weighted-crunches",
+  "weighted-sit-up",
+  "weighted-sit-ups-with-bands",
+  "windmills",
+  "worlds-greatest-stretch",
+  "wrist-circles"
+ ],
+ "lexiconEquipmentMismatch": [
+  {
+   "movement": "goblet-squat",
+   "exercise": "goblet-squat",
+   "movementEquipment": [
+    "kettlebell",
+    "dumbbell"
+   ],
+   "exerciseEquipment": [
+    "kettlebell"
+   ],
+   "action": "merged"
+  },
+  {
+   "movement": "pistol",
+   "exercise": "kettlebell-pistol-squat",
+   "movementEquipment": [],
+   "exerciseEquipment": [
+    "kettlebell"
+   ],
+   "action": "split"
+  },
+  {
+   "movement": "thruster",
+   "exercise": "kettlebell-thruster",
+   "movementEquipment": [
+    "barbell"
+   ],
+   "exerciseEquipment": [
+    "kettlebell"
+   ],
+   "action": "split"
+  },
+  {
+   "movement": "dumbbell-thruster",
+   "exercise": "kettlebell-thruster",
+   "movementEquipment": [
+    "dumbbell"
+   ],
+   "exerciseEquipment": [
+    "kettlebell"
+   ],
+   "action": "split"
+  },
+  {
+   "movement": "dumbbell-deadlift",
+   "exercise": "barbell-deadlift",
+   "movementEquipment": [
+    "dumbbell"
+   ],
+   "exerciseEquipment": [
+    "barbell"
+   ],
+   "action": "split"
+  },
+  {
+   "movement": "sumo-deadlift-high-pull",
+   "exercise": "kettlebell-sumo-high-pull",
+   "movementEquipment": [
+    "barbell",
+    "kettlebell"
+   ],
+   "exerciseEquipment": [
+    "kettlebell"
+   ],
+   "action": "merged"
+  },
+  {
+   "movement": "dumbbell-clean-and-jerk",
+   "exercise": "one-arm-kettlebell-clean-and-jerk",
+   "movementEquipment": [
+    "dumbbell"
+   ],
+   "exerciseEquipment": [
+    "kettlebell"
+   ],
+   "action": "split"
+  },
+  {
+   "movement": "dumbbell-snatch",
+   "exercise": "one-arm-kettlebell-snatch",
+   "movementEquipment": [
+    "dumbbell"
+   ],
+   "exerciseEquipment": [
+    "kettlebell"
+   ],
+   "action": "split"
+  },
+  {
+   "movement": "turkish-get-up",
+   "exercise": "kettlebell-turkish-get-up-lunge-style",
+   "movementEquipment": [
+    "kettlebell",
+    "dumbbell"
+   ],
+   "exerciseEquipment": [
+    "kettlebell"
+   ],
+   "action": "merged"
+  },
+  {
+   "movement": "ring-row",
+   "exercise": "bodyweight-mid-row",
+   "movementEquipment": [
+    "rings"
+   ],
+   "exerciseEquipment": [],
+   "action": "split"
+  },
+  {
+   "movement": "ring-push-up",
+   "exercise": "pushups",
+   "movementEquipment": [
+    "rings"
+   ],
+   "exerciseEquipment": [],
+   "action": "split"
+  },
+  {
+   "movement": "muscle-up",
+   "exercise": "kipping-muscle-up",
+   "movementEquipment": [
+    "rings",
+    "pull_up_bar"
+   ],
+   "exerciseEquipment": [
+    "pull_up_bar"
+   ],
+   "action": "split"
+  },
+  {
+   "movement": "strict-muscle-up",
+   "exercise": "muscle-up",
+   "movementEquipment": [
+    "rings",
+    "pull_up_bar"
+   ],
+   "exerciseEquipment": [
+    "pull_up_bar"
+   ],
+   "action": "split"
+  },
+  {
+   "movement": "back-extension",
+   "exercise": "hyperextensions-back-extensions",
+   "movementEquipment": [
+    "ghd"
+   ],
+   "exerciseEquipment": [],
+   "action": "merged"
+  },
+  {
+   "movement": "hip-extension",
+   "exercise": "hyperextensions-back-extensions",
+   "movementEquipment": [
+    "ghd"
+   ],
+   "exerciseEquipment": [],
+   "action": "merged"
+  },
+  {
+   "movement": "hip-and-back-extension",
+   "exercise": "hyperextensions-back-extensions",
+   "movementEquipment": [
+    "ghd"
+   ],
+   "exerciseEquipment": [],
+   "action": "merged"
+  },
+  {
+   "movement": "box-step-up",
+   "exercise": "dumbbell-step-ups",
+   "movementEquipment": [
+    "box"
+   ],
+   "exerciseEquipment": [
+    "dumbbell",
+    "box"
+   ],
+   "action": "split"
+  },
+  {
+   "movement": "bike",
+   "exercise": "air-bike",
+   "movementEquipment": [
+    "bike"
+   ],
+   "exerciseEquipment": [],
+   "action": "split"
+  },
+  {
+   "movement": "farmers-carry",
+   "exercise": "farmers-walk",
+   "movementEquipment": [
+    "dumbbell",
+    "kettlebell",
+    "farmers_handles"
+   ],
+   "exerciseEquipment": [
+    "farmers_handles"
+   ],
+   "action": "split"
+  },
+  {
+   "movement": "dumbbell-overhead-squat",
+   "exercise": "one-arm-overhead-kettlebell-squats",
+   "movementEquipment": [
+    "dumbbell"
+   ],
+   "exerciseEquipment": [
+    "kettlebell"
+   ],
+   "action": "split"
+  },
+  {
+   "movement": "renegade-row",
+   "exercise": "alternating-renegade-row",
+   "movementEquipment": [
+    "dumbbell"
+   ],
+   "exerciseEquipment": [
+    "kettlebell"
+   ],
+   "action": "split"
+  },
+  {
+   "movement": "bike-sprint",
+   "exercise": "air-bike",
+   "movementEquipment": [
+    "bike"
+   ],
+   "exerciseEquipment": [],
+   "action": "split"
+  },
+  {
+   "movement": "dumbbell-swing",
+   "exercise": "one-arm-kettlebell-swings",
+   "movementEquipment": [
+    "dumbbell"
+   ],
+   "exerciseEquipment": [
+    "kettlebell"
+   ],
+   "action": "split"
+  },
+  {
+   "movement": "goblet-carry",
+   "exercise": "farmers-walk",
+   "movementEquipment": [
+    "kettlebell",
+    "dumbbell"
+   ],
+   "exerciseEquipment": [
+    "farmers_handles"
+   ],
+   "action": "split"
+  },
+  {
+   "movement": "weighted-plank",
+   "exercise": "plank",
+   "movementEquipment": [
+    "weight_plate"
+   ],
+   "exerciseEquipment": [],
+   "action": "merged"
+  },
+  {
+   "movement": "face-pull",
+   "exercise": "face-pull",
+   "movementEquipment": [],
+   "exerciseEquipment": [
+    "cable"
+   ],
+   "action": "merged"
+  },
+  {
+   "movement": "yoke-carry",
+   "exercise": "rickshaw-carry",
+   "movementEquipment": [
+    "yoke"
+   ],
+   "exerciseEquipment": [],
+   "action": "merged"
+  },
+  {
+   "movement": "wall-ball-sit-up",
+   "exercise": "sit-up",
+   "movementEquipment": [
+    "medicine_ball"
+   ],
+   "exerciseEquipment": [],
+   "action": "merged"
+  },
+  {
+   "movement": "weighted-sit-up",
+   "exercise": "sit-up",
+   "movementEquipment": [
+    "kettlebell",
+    "dumbbell",
+    "weight_plate"
+   ],
+   "exerciseEquipment": [],
+   "action": "split"
+  },
+  {
+   "movement": "bike-distance",
+   "exercise": "air-bike",
+   "movementEquipment": [
+    "bike"
+   ],
+   "exerciseEquipment": [],
+   "action": "split"
+  }
+ ]
+}
