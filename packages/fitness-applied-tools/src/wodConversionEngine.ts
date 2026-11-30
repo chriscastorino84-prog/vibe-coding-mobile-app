@@ -390,7 +390,8 @@ function splitByLexicon(text: string, lexicon?: WodLexicon): string[] {
       remainder = remainder.slice(scheme[0].length);
     }
     // A trailing qualifier that belongs to this movement: ", alternating" / ", left arm" / "(15 feet)".
-    const qual = remainder.match(/^(?:,\s*)?((?:alternating|each arm|left arm|right arm|unbroken|synchro(?:nized)?|to \d+ ft\.?|\(\s*[^)]*\)|\d+-ft\.? rope)\b[^A-Z]*)/);
+    // The word boundary applies to the word qualifiers only; a parenthetical ends in ")" and is followed by a space.
+    const qual = remainder.match(/^(?:,\s*)?((?:(?:alternating|each arm|left arm|right arm|unbroken|synchro(?:nized)?|to \d+ ft\.?|\d+-ft\.? rope|\d[\d,.]*(?:\s*\/\s*\d[\d,.]*)?\s*-?\s*(?:lbs?|kg|pounds?))\b\.?|\(\s*[^)]*\))[^A-Z]*)/);
     if (qual && !recogniseMovement(qual[1], lexicon)) {
       out.push(`${piece} ${qual[1]}`.trim());
       rest = remainder.slice(qual[0].length);
