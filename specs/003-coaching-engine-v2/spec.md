@@ -135,6 +135,24 @@ Coach-branded builds as a premium tier.
   fractional and direct sets, days trained and the biggest day for each
   muscle group.
 
+- **FR-E12 Excel export.** A compiled program exports to an Excel file. The
+  program file stays the master copy; the Excel file is never read back. A
+  coach must be able to open it and know what every sheet, row, column and
+  cell is: a guide sheet, a title and one-line description on every sheet, a
+  note on every column header, plain words instead of codes, and no empty
+  cell inside a table ("—" means "does not apply").
+- **FR-E13 Blank programs.** A coach sets a program up in two parts: the
+  settings first (length, cycles, training days, and each workout's style and
+  structure), the exercises second. A line with no exercise yet is an open
+  slot (`OPEN_SLOT_ID`). A program with open slots compiles with every week,
+  workout, set and rest in place, counts its sets and minutes, trains no
+  muscle group on those lines, and carries an `open_slot` error so it is
+  never taken for a finished program. It exports to a blank Excel file: the
+  Exercise cells of open lines are empty and blue, the guide says what is
+  blank and how to finish it, the weight shows what the coach wrote ("80% of
+  max"), and a "Still to choose" sheet replaces the sheets that need
+  exercises to mean anything.
+
 ## Functional requirements — platform (later phases)
 
 - **FR-P1 Roles.** user, client, coach, team coach, admin. A person may be
