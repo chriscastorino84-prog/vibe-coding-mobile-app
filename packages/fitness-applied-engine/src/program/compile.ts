@@ -16,6 +16,8 @@ import { WORKLOAD_COLUMNS, type WorkloadProfile } from '../vectors/columns.js';
 import { buildManifest, encode, round } from '../vectors/encode.js';
 import type { ExerciseVectorStore } from '../vectors/store.js';
 import { ADVISORY_VERSION, VOLUME_METHOD, buildAdvisories, type Advisory, type WeekEvidence } from './advisories.js';
+import { describeProgression } from './describe.js';
+import { OPEN_SLOT_EXERCISE, OPEN_SLOT_ID } from './openSlot.js';
 import { applyBlockProgression, applyDeload, applyProgression } from './progression.js';
 import { resolveSets, type ResolvedSet, type Warning } from './resolve.js';
 import {
@@ -31,6 +33,8 @@ export type ResolvedItem = {
   label?: string;
   exerciseId: string;
   name: string;
+  /** The exercise for this line has not been chosen yet (see program/openSlot.ts). */
+  open?: true;
   substitutedFrom?: { exerciseId: string; name: string; reason: string };
   side: 'both' | 'each' | 'left' | 'right' | 'alternating';
   sets: ResolvedSet[];
@@ -41,6 +45,8 @@ export type ResolvedItem = {
   instructions: string[];
   media: Exercise['media'];
   adaptive: boolean;
+  /** What changes from week to week, in plain words. */
+  progression: string;
   progressionNote?: string;
   notes?: string;
 };
@@ -57,6 +63,8 @@ export type ResolvedBlock = {
   score: ScoreType;
   rounds?: number;
   roundScheme?: number[];
+  /** Rest after each pass through a superset, circuit or other grouped block. */
+  restBetweenRoundsSeconds?: number;
   ladder?: Block['ladder'];
   partner?: Block['partner'];
   items: ResolvedItem[];
@@ -257,11 +265,13 @@ export function compileProgram(draftInput: ProgramDraftInput, clientInput: Clien
           const block = applyBlockProgression(raw, ctxBase);
           const path = `w${programWeek + 1}.${session.id}.${block.id}`;
           const items: ResolvedItem[] = block.items.map((item) => {
-            const original = byId.get(item.exerciseId);
+            const open = item.exerciseId === OPEN_SLOT_ID;
+            const original = open ? OPEN_SLOT_EXERCISE : byId.get(item.exerciseId);
             const ipath = `${path}.${item.id}`;
+            if (open) warn({ code: 'open_slot', severity: 'error', path: ipath, message: 'No exercise has been chosen for this line yet' });
             if (!original) {
               warn({ code: 'unknown_exercise', severity: 'error', path: ipath, message: `exercise "${item.exerciseId}" is not in the catalog` });
-              return { id: item.id, exerciseId: item.exerciseId, name: item.exerciseId, side: item.side, sets: [], tracking: [], patterns: [], primaryGroups: [], instructions: [], media: { images: [], videos: [] }, adaptive: false };
+              return { id: item.id, exerciseId: item.exerciseId, name: item.exerciseId, side: item.side, sets: [], tracking: [], patterns: [], primaryGroups: [], instructions: [], media: { images: [], videos: [] }, adaptive: false, progression: describeProgression(item.progression ?? block.progression, program.units) };
             }
             let exercise = original;
             let substitutedFrom: ResolvedItem['substitutedFrom'];
@@ -288,12 +298,13 @@ export function compileProgram(draftInput: ProgramDraftInput, clientInput: Clien
             const progressed = applyProgression(item, progression, { ...ctxBase, occurrence });
             const sets = deload ? applyDeload(progressed.sets, deload) : progressed.sets;
             const defaultRest = item.restSeconds ?? (SET_FORMATS.has(block.format) && (block.format === 'straight_sets' || block.format === 'pyramid' || block.format === 'reverse_pyramid' || block.format === 'wave' || block.format === 'cluster' || block.format === 'drop_set' || block.format === 'rest_pause' || block.format === 'myo_reps') ? DEFAULT_REST[block.role] : undefined);
-            const resolved = resolveSets(sets, { program, client, exercise, maxKey: substitutedFrom ? null : exercise.id, side: item.side, path: ipath, warn }, defaultRest);
+            const resolved = resolveSets(sets, { program, client, exercise, maxKey: substitutedFrom ? null : exercise.id, side: item.side, path: ipath, warn: open ? () => undefined : warn }, defaultRest);
             return {
               id: item.id,
               ...(item.label ? { label: item.label } : {}),
               exerciseId: exercise.id,
               name: exercise.name,
+              ...(open ? { open: true as const } : {}),
               ...(substitutedFrom ? { substitutedFrom } : {}),
               side: item.side,
               sets: resolved,
@@ -304,6 +315,7 @@ export function compileProgram(draftInput: ProgramDraftInput, clientInput: Clien
               instructions: exercise.instructions,
               media: exercise.media,
               adaptive: progressed.adaptive,
+              progression: describeProgression(progression, program.units),
               ...(progressed.note ? { progressionNote: progressed.note } : {}),
               ...(item.notes ? { notes: item.notes } : {}),
             };
@@ -320,6 +332,7 @@ export function compileProgram(draftInput: ProgramDraftInput, clientInput: Clien
             score: blockScore(block, hasLoad),
             ...(block.rounds !== undefined ? { rounds: block.rounds } : {}),
             ...(block.roundScheme ? { roundScheme: block.roundScheme } : {}),
+            ...(block.restBetweenRoundsSeconds !== undefined ? { restBetweenRoundsSeconds: block.restBetweenRoundsSeconds } : {}),
             ...(block.ladder ? { ladder: block.ladder } : {}),
             ...(block.partner ? { partner: block.partner } : {}),
             items,
@@ -372,9 +385,10 @@ export function compileProgram(draftInput: ProgramDraftInput, clientInput: Clien
         addTo(profile.formatCounts, b.format, 1);
         const multiplier = SET_FORMATS.has(b.format) ? (b.rounds ?? 1) : (b.roundScheme?.length ?? b.rounds ?? b.timer.rounds ?? 1);
         for (const it of b.items) {
-          const x = byId.get(it.exerciseId);
+          // A line with no exercise yet still counts its sets and minutes; it just trains no muscle group.
+          const x = it.open ? OPEN_SLOT_EXERCISE : byId.get(it.exerciseId);
           if (!x) continue;
-          x.equipment.forEach((e) => equipment.add(e));
+          if (!it.open) x.equipment.forEach((e) => equipment.add(e));
           const strengthBlock = b.intentions.includes('max_strength');
           const powerBlock = b.intentions.includes('power') && !strengthBlock;
           const resistance = !NOT_RESISTANCE.has(x.modality);

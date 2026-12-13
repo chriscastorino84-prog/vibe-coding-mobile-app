@@ -29,6 +29,9 @@
 - [ ] A23a Read the full ACSM 2026 position stand and confirm the ranges and the "major muscle group" list (numbers so far are from ACSM's own summary)
 - [x] A24 Power and muscular-endurance scenario programs (H, I)
 - [ ] A25 Export adapters: Apple WorkoutKit, Android Health Connect training plans
+- [x] A26 Excel export of a compiled program (`src/export/`): self-explaining workbook, plain-language labels, tests over every scenario
+- [x] A28 Blank programs (`src/program/openSlot.ts`): open slots compile, are flagged, and export to a blank workbook with a "Still to choose" sheet; tests over every scenario
+- [ ] A27 Tools layer as its own step: per block, the timers, counters and logging fields the app shows (the compiler already sets timer, score and tracking fields)
 
 ## Phase B — Platform data (Supabase)
 - [ ] B1 Roles: user, client, coach, team coach, admin (one person can be coach and client)

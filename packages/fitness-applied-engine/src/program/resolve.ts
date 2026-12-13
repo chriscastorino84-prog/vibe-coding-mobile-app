@@ -30,6 +30,8 @@ export type ResolvedLoad = {
   method?: string;
   /** The planned target could not be met as written and a fallback was used. */
   fallback?: boolean;
+  /** With a fallback: the percentage the coach wrote, and what it is a percentage of. */
+  planned?: { percent: number; of: '1RM' | 'training max' };
   /** The app finishes this number from what the client logs (top-set percentages, adaptive models). */
   dependsOnLog?: boolean;
 };
@@ -123,9 +125,9 @@ export function resolveLoad(s: SetPrescription, ctx: ResolveContext, prev: Resol
     ctx.warn({ code: 'missing_max', severity: 'warning', path: ctx.path, message: `No ${basisName} for ${exercise.name}${ctx.maxKey === null ? ' (substituted exercise)' : ''}; ${program.settings.missingMax === 'rpe' ? 'prescribed by RPE instead' : 'load left for the client to choose'}` });
     if (program.settings.missingMax === 'rpe' && reps !== undefined) {
       const rpe = rpeForPercent(reps, pct / 100);
-      return { type: L.type, display: `RPE ${fmt(rpe)} (${fmt(pct)}% target)`, rpe, fallback: true, basis: `no ${basisName} on file` };
+      return { type: L.type, display: `RPE ${fmt(rpe)} (${fmt(pct)}% target)`, rpe, fallback: true, basis: `no ${basisName} on file`, planned: { percent: pct, of: basisName } };
     }
-    return { type: L.type, display: `${fmt(pct)}% of ${basisName} (choose a load)`, fallback: true };
+    return { type: L.type, display: `${fmt(pct)}% of ${basisName} (choose a load)`, fallback: true, planned: { percent: pct, of: basisName } };
   };
   switch (L.type) {
     case 'none': return { type: 'none', display: '' };

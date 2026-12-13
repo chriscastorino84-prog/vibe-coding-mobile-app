@@ -14,11 +14,12 @@ whiteboard text ("21-15-9 thrusters 95/65, pull-ups") ─▶ block ─▶ compil
 
 ```
 npm install
-npm test                  # 104 tests, including the scenario coverage suite and the movement coverage gate
+npm test                  # 136 tests, including the scenario coverage suite and the movement coverage gate
 npm run typecheck
 npm run build:catalog -- --exercises <free-exercise-db exercises.json> [--embeddings http]
 npm run scenario-matrix   # regenerates specs/003-coaching-engine-v2/scenario-matrix.md
 npm run coverage-audit    # regenerates specs/003-coaching-engine-v2/movement-coverage.md
+npx tsx scripts/export-xlsx.ts strengthLinear out.xlsx   # sample Excel export of a scenario program
 ```
 
 `build:catalog` writes `content/engine/`: `exercises.json` (the ontology),
@@ -44,6 +45,8 @@ Get the public-domain source with:
 | Progression | `src/program/progression.ts` | The coach picks the model and numbers; adaptive models are flagged so the app adjusts from logs. |
 | Compiler | `src/program/compile.ts` | Loads, effort, HR, pace, units, rounding, deloads, dates, substitutions, weekly analytics, target checks, workload vector, content hash. |
 | Advisories | `src/program/advisories.ts` | Evidence notes for the coach (ACSM 2026: strength ~80% 1RM and 2–3 sets, growth ~10 weekly sets per group, power 30–70% 1RM, each major group twice a week). Never block; switch off per program; each names its source and version. Analytics also give days per week and the biggest day for each muscle group. |
+| Excel export | `src/export/` | `rows.ts` turns a compiled program into a flat table (one row per exercise line, no empty cells, no codes). `excel.ts` writes the workbook: a Read me guide, overview, the full filterable table, one sheet per week, muscles by week, exercises and coach notes. Every header has a note. The file is an export; nothing reads it back. `excel.ts` is not in `src/index.ts`, so apps that never export do not load the spreadsheet library. |
+| Blank programs | `src/program/openSlot.ts` | A line with no exercise yet is an open slot. A program with open slots compiles (sets, rest and minutes in place, no muscles trained, an `open_slot` error on each line) and exports to a blank workbook: empty blue Exercise cells, the weight as the coach wrote it, and a "Still to choose" sheet. |
 | Whiteboard import | `src/program/wodImport.ts` | Uses the shared parser in `@fitness-applied/tools`. |
 
 ## Rules it keeps

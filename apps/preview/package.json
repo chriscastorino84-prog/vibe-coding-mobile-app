@@ -1,0 +1,27 @@
+{
+  "name": "@fitness-applied/preview",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Test build: the coach's builder (cut sheet, exercises, confirm), the engine, the blank and final Excel exports and the client workout flow, running entirely in the browser.",
+  "scripts": {
+    "build": "node build.mjs",
+    "smoke": "tsx --tsconfig tsconfig.json smoke.tsx",
+    "typecheck": "tsc --noEmit",
+    "e2e": "node build.mjs && node e2e.mjs",
+    "check": "tsc --noEmit && node build.mjs && tsx --tsconfig tsconfig.json smoke.tsx && node e2e.mjs"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.4",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "esbuild": "^0.25.0",
+    "jsdom": "^26.1.0",
+    "tsx": "^4.23.15",
+    "typescript": "~6.0.3"
+  }
+}
